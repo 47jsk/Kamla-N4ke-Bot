@@ -1,0 +1,81 @@
+{"time": "2025-06-15 20:28:38,156", "level": "INFO", "message": "
+Logged In As Eternity#2318
+Type .help To Begin
+Version: v14.2
+═══════════════════════════
+"}
+{"time": "2025-06-15 20:29:23,254", "level": "INFO", "message": "Deleted 50 channels in Eternity X Afk"}
+{"time": "2025-06-15 20:29:23,683", "level": "ERROR", "message": "Command error: Command raised an exception: NotFound: 404 Not Found (error code: 10003): Unknown Channel"}
+{"time": "2025-06-15 20:29:32,529", "level": "INFO", "message": "Sent message 2 in no"}
+{"time": "2025-06-15 20:29:33,113", "level": "INFO", "message": "Sent message 4 in no"}
+{"time": "2025-06-15 20:29:33,962", "level": "INFO", "message": "Sent message 6 in no"}
+{"time": "2025-06-15 20:29:34,638", "level": "INFO", "message": "Sent message 8 in no"}
+{"time": "2025-06-15 20:29:35,204", "level": "INFO", "message": "Sent message 10 in no"}
+{"time": "2025-06-15 20:29:35,684", "level": "INFO", "message": "Sent message 12 in no"}
+{"time": "2025-06-15 20:29:36,233", "level": "INFO", "message": "Sent message 14 in no"}
+{"time": "2025-06-15 20:29:36,782", "level": "INFO", "message": "Sent message 16 in no"}
+{"time": "2025-06-15 20:29:41,509", "level": "INFO", "message": "Sent message 18 in no"}
+{"time": "2025-06-15 20:29:42,209", "level": "INFO", "message": "Sent message 20 in no"}
+{"time": "2025-06-15 20:29:42,746", "level": "ERROR", "message": "Command error: Command "hell" is not found"}
+{"time": "2025-06-15 20:29:42,798", "level": "INFO", "message": "Sent message 22 in no"}
+{"time": "2025-06-15 20:29:43,297", "level": "INFO", "message": "Sent message 24 in no"}
+{"time": "2025-06-15 20:29:44,075", "level": "INFO", "message": "Sent message 26 in no"}
+{"time": "2025-06-15 20:29:44,693", "level": "INFO", "message": "Sent message 28 in no"}
+{"time": "2025-06-15 20:29:45,176", "level": "INFO", "message": "Sent message 30 in no"}
+{"time": "2025-06-15 20:29:50,320", "level": "INFO", "message": "Sent message 2 in no"}
+{"time": "2025-06-15 20:29:50,990", "level": "INFO", "message": "Sent message 4 in no"}
+{"time": "2025-06-15 20:29:51,335", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 20:29:51,339", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 20:29:51,533", "level": "INFO", "message": "Sent message 6 in no"}
+{"time": "2025-06-15 20:29:52,154", "level": "INFO", "message": "Sent message 8 in no"}
+{"time": "2025-06-15 20:29:52,825", "level": "INFO", "message": "Sent message 10 in no"}
+{"time": "2025-06-15 20:29:58,677", "level": "INFO", "message": "Sent message 12 in no"}
+{"time": "2025-06-15 20:29:59,418", "level": "INFO", "message": "Sent message 14 in no"}
+{"time": "2025-06-15 20:29:59,963", "level": "INFO", "message": "Sent message 16 in no"}
+{"time": "2025-06-15 20:30:00,620", "level": "INFO", "message": "Sent message 18 in no"}
+{"time": "2025-06-15 20:30:01,278", "level": "INFO", "message": "Sent message 20 in no"}
+{"time": "2025-06-15 20:30:01,771", "level": "INFO", "message": "Sent message 22 in no"}
+{"time": "2025-06-15 20:30:02,295", "level": "INFO", "message": "Sent message 24 in no"}
+{"time": "2025-06-15 20:30:06,965", "level": "INFO", "message": "Sent message 26 in no"}
+{"time": "2025-06-15 20:30:07,403", "level": "INFO", "message": "Stopped 1 tasks by jass.fr_"}
+{"time": "2025-06-15 20:30:07,768", "level": "INFO", "message": "Sent webhook log for .stop in Eternity X Afk"}
+{"time": "2025-06-15 20:30:26,315", "level": "INFO", "message": "Sent webhook log for .spam in Eternity X Afk"}
+{"time": "2025-06-15 20:30:26,318", "level": "ERROR", "message": "Error in spam: 'custom_messages'"}
+{"time": "2025-06-15 20:30:26,318", "level": "ERROR", "message": "Command error: Command raised an exception: UnboundLocalError: cannot access local variable 'webhooks' where it is not associated with a value"}
+{"time": "2025-06-15 21:04:48,682", "level": "INFO", "message": "
+Logged In As Eternity#2318
+Type .help To Begin
+Version: v14.3
+═══════════════════════════
+"}
+{"time": "2025-06-15 21:05:05,235", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 21:05:05,251", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 21:26:10,458", "level": "INFO", "message": "
+Logged In As Eternity#2318
+Type .help To Begin
+Version: v14.3
+═══════════════════════════
+"}
+{"time": "2025-06-15 21:27:10,664", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 21:27:10,694", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 21:29:18,882", "level": "INFO", "message": "
+Logged In As Eternity#2318
+Type .help To Begin
+Version: v14.3
+═══════════════════════════
+"}
+{"time": "2025-06-15 21:29:55,994", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 21:29:55,998", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 21:30:16,843", "level": "INFO", "message": "Sent webhook log for .setcustom channels in Eternity X Afk"}
+{"time": "2025-06-15 21:30:22,220", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 21:30:22,223", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 21:31:29,016", "level": "INFO", "message": "Sent webhook log for .boom in Eternity X Afk"}
+{"time": "2025-06-15 21:31:29,020", "level": "ERROR", "message": "Error in boom: 'custom_messages'"}
+{"time": "2025-06-15 21:32:01,282", "level": "ERROR", "message": "Command error: values is a required argument that is missing."}
+{"time": "2025-06-15 21:33:14,667", "level": "INFO", "message": "Sent webhook log for .setcustom messages in Eternity X Afk"}
+{"time": "2025-06-15 21:33:20,301", "level": "INFO", "message": "Deleted 1 channels"}
+{"time": "2025-06-15 21:33:20,719", "level": "ERROR", "message": "Command error: Command raised an exception: NotFound: 404 Not Found (error code: 10003): Unknown Channel"}
+{"time": "2025-06-15 21:33:20,913", "level": "ERROR", "message": "Failed to send error message: 404 Not Found (error code: 10003): Unknown Channel"}
+{"time": "2025-06-15 21:34:26,862", "level": "INFO", "message": "Deleted 50 channels"}
+{"time": "2025-06-15 21:34:27,222", "level": "ERROR", "message": "Command error: Command raised an exception: NotFound: 404 Not Found (error code: 10003): Unknown Channel"}
+{"time": "2025-06-15 21:34:27,393", "level": "ERROR", "message": "Failed to send error message: 404 Not Found (error code: 10003): Unknown Channel"}
